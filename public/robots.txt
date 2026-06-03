@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lifetrack-pro.lovable.app/sitemap.xml
